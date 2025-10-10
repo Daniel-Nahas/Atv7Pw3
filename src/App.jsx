@@ -1,20 +1,23 @@
-// App.jsx
-import './App.css';
-import Lista from './components/Lista';
+// src/App.jsx 
 
-function App() {
+import './App.css'; 
 
-  const meusFilmes = []
+import Lista from './components/Lista'; 
 
-  return (
-    <div className='App'>
-      
-      <h1>CRIE SUA LISTA DE FILMES PREFERIDOS</h1>
+function App() { 
 
-      <Lista itens = {meusFilmes}/>
+  return ( 
 
-    </div>
-  )
-}
+    <div className='App'> 
 
-export default App;
+      <h1>CRIE SUA LISTA DE FILMES PREFERIDOS</h1> 
+
+      <Lista /> 
+
+    </div> 
+
+  ) 
+
+} 
+
+export default App; 

@@ -1,63 +1,71 @@
-body {
-    margin: 0;
-    padding: 0;
-    font-family: 'Arial', sans-serif;
-    background-color: #f9fafc;
-    color: #333;
-  }
-  
-  .App {
-    text-align: center;
-    padding: 20px;
-    max-width: 600px;
-    margin: auto;
-  }
-  
-  /* Títulos */
-  h1, h2 {
-    color: #4a90e2;
-    margin-bottom: 20px;
-  }
-  
-  /* Seções separadas */
-  .section {
-    margin: 40px 0; /* espaçamento entre cada bloco */
-    padding: 20px;
-    border-radius: 10px;
-    background: #fff;
-    box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
-  }
-  
-  /* Inputs */
-  form input {
-    display: block;           /* coloca um embaixo do outro */
-    width: 80%;               /* ocupa boa largura */
-    margin: 10px auto;        /* espaçamento entre inputs */
-    padding: 10px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
-  }
-  
-  form button, 
-  form input[type="submit"],
-  button {
-    background: #4a90e2;
-    color: white;
-    padding: 10px 20px;
-    border-radius: 8px;
-    border: none;
-    margin-top: 10px;
-    cursor: pointer;
-    transition: 0.3s;
-  }
-  
-  button:hover,
-  form input[type="submit"]:hover {
-    background: #357abd;
-  }
-  
-  /* Espaço maior entre os eventos */
-  .eventos-container {
-    display: flex;
-    flex-direction: column
-  
+/*src/App.css*/
+App.css 
+
+.App {
+  text-align: center;
+  min-height: 100vh; 
+  padding: 20px; 
+  background: linear-gradient(180deg, #1c1c1c 0%, #000000 100%); color: #caf4f7; 
+  font-family: 'Arial', sans-serif; 
+} 
+
+h1 { 
+  font-size: 2.5rem; 
+  color: #ffcc00; 
+  margin-bottom: 30px; 
+  text-shadow: 2px 2px 4px black; 
+} 
+
+h2 {
+  text-align: center;
+}
+
+form { 
+  background: rgba(255, 255, 255, 0.05); 
+  padding: 20px; 
+  border-radius: 12px; 
+  box-shadow: 0px 0px 12px rgba(255, 204, 0, 0.4); 
+  display: inline-block;
+  margin-left: 225px;
+} 
+
+.form { 
+  margin-bottom: 15px; 
+  text-align: left; 
+} 
+
+label { 
+  font-weight: bold; 
+  color: #ffcc00; 
+} 
+
+input[type="text"], input[type="number"] { 
+  width: 100%; 
+  padding: 10px; 
+  border: 2px solid #ffcc00; 
+  border-radius: 8px; 
+  background: #111; 
+  color: #fff; 
+} 
+
+input[type="text"]::placeholder, input[type="number"]::placeholder { 
+  color: #aaa; 
+} 
+
+ul { 
+  list-style: none; 
+  padding: 0; 
+  margin-top: 20px; 
+} 
+
+ul li { 
+  background: #222; 
+  border-left: 6px solid #ffcc00; 
+  margin: 10px auto; 
+  padding: 10px; 
+  border-radius: 6px; 
+  width: 60%; 
+  text-align: left; 
+  color: #fff; 
+  font-size: 1.1rem; 
+} 
